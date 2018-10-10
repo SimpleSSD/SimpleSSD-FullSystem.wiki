@@ -1,4 +1,4 @@
-# SimpleSSD FullSystem version 1.1 running instruction
+This page is written based on tag v1.1-rc11.
 This page will be removed when version 2.0 released, with homepage renewal.
 
 ## Prepare a source code
@@ -101,3 +101,5 @@ Move compiled files to `$M5_PATH/binaries`
 ```shell
 mv *.dtb $M5_PATH/binaries
 ```
+
+Now you are ready to run simulation.
