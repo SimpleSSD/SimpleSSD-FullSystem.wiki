@@ -3,11 +3,14 @@ First, clone this repository.
 ```shell
 git clone git@github.com:simplessd/simplessd-fullsystem
 cd simplessd-fullsystem
+git checkout v1.1-rc11
 ```
 
 Initialize and update submodules.
 ```shell
 git submodule update --init --recursive
+cd src/dev/storage/simplessd
+git checkout v1.1-rc12
 ```
 
 Now, full system code are prepared with proper version of SimpleSSD library.
@@ -36,6 +39,7 @@ SimpleSSD FullSystem supports `X86` and `ARM` architectures.
 Example command line to build SimpleSSD FullSystem.  
 For more options, you can check [here](http://gem5.org/Build_System).
 ```shell
+# At root of SimpleSSD FullSystem source code
 # Optimized build with ARM architecture
 # Parallel compilation with 4 jobs, do not install git hook
 scons build/ARM/gem5.opt -j 4 --ignore-style
