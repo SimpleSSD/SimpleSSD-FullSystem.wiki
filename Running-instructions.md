@@ -45,4 +45,30 @@ Check NVMe works by:
 ```
 You can see CAMELab NVMe Controller on `/dev/nvme0` and `/dev/nvme0n1` device nodes.
 
+```
+INIT: version 2.88 booting
+Starting udev
+starting version 232
+[    2.928547] EXT4-fs (sda1): re-mounted. Opts: data=ordered
+hwclock: can't open '/dev/misc/rtc': No such file or directory
+Mon Dec 12 07:18:58 UTC 2016
+hwclock: can't open '/dev/misc/rtc': No such file or directory
+INIT: Entering runlevel: 3
+haveged: listening socket at 3
+haveged: haveged starting up
+Configuring network interfaces... ifconfig: SIOCGIFFLAGS: No such device
+Prefare for gem5-specific works...
+Mon Dec 12 07:18:58 UTC 2016
+Reading scripts...
+
+OpenEmbedded nodistro.0 genericarmv8 /dev/ttySA0
+
+genericarmv8 login: root
+root@genericarmv8:~# ./nvme list
+Node             SN                   Model                                    Namespace Usage                      Format           FW Rev  
+---------------- -------------------- ---------------------------------------- --------- -------------------------- ---------------- --------
+/dev/nvme0n1     00000000000000000000 gem5 NVMe Controller by Donghyun Gouk    1         412.32  GB / 412.32  GB    512   B +  0 B   v01.0000
+root@genericarmv8:~# m5 exit
+```
+
 Now you can evaluate any program with _**full-system simulation support**_.
