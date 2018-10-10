@@ -7,6 +7,25 @@ SimpleSSD prints statistics to `gem5 statistic printout`.
 This contains statistics from each layer of SimpleSSD (HIL, ICL, FTL and PAL).
 See previous section for analyze this.
 
+```
+system.pci_nvme.command_count                      61                       # Total number of NVMe command handled
+system.pci_nvme.hil.read.request_count             44                       # Read request count
+system.pci_nvme.hil.read.bytes                1064960                       # Read data size in byte
+system.pci_nvme.hil.read.busy              2511948297                       # Device busy time when read
+system.pci_nvme.hil.write.request_count             0                       # Write request count
+system.pci_nvme.hil.write.bytes                     0                       # Write data size in byte
+system.pci_nvme.hil.write.busy                      0                       # Device busy time when write
+system.pci_nvme.hil.request_count                  44                       # Total request count
+system.pci_nvme.hil.bytes                     1064960                       # Total data size in byte
+system.pci_nvme.hil.busy                   2511948297                       # Total device busy time
+system.pci_nvme.icl.generic_cache.read.request_count           65                       # Read request count
+system.pci_nvme.icl.generic_cache.read.from_cache           34                       # Read requests that served from cache
+system.pci_nvme.icl.generic_cache.write.request_count            0                       # Write request count
+system.pci_nvme.icl.generic_cache.write.to_cache            0                       # Write requests that served to cache
+system.pci_nvme.ftl.page_mapping.gc_count            0                       # Total GC count
+system.pci_nvme.ftl.page_mapping.reclaimed_blocks            0                       # Total reclaimed blocks in GC
+```
+
 SimpleSSD prints debug log to `stdout` of `gem5` (you can change this from source code).
 
 Following is example of debug log when initializing SimpleSSD.
